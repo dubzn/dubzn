@@ -213,5 +213,4 @@ the projects were presented:
 ## Contact
 
 - X: [@dub_zn](https://x.com/dub_zn)
-- [Caravana Studio](https://caravana.studio)
 - [Send me an email](mailto:santiagodgalvan@gmail.com)
