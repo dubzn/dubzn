@@ -6,34 +6,34 @@ I'm a backend engineer with 5+ years of experience building and operating
 production APIs, background workers, payment flows, release pipelines, and
 blockchain infrastructure.
 
-At [Caravana Studio](https://caravana.studio), I work as
-backend engineer on [Jokers of Neon](https://jokersofneon.com/), a production
+I'm currently a senior blockchain engineer at [Remitee](https://business.remitee.com/en),
+working on onchain infrastructure for cross-border payments.
+
+Previously, I worked as a backend engineer at [Caravana Studio](https://caravana.studio)
+on [Jokers of Neon](https://jokersofneon.com/), a production
 multichain, cross-platform onchain card game on Celo and Starknet, available on
 the web, App Store, Google Play, and desktop. The game has processed 350K+
 Starknet mainnet transactions since December 2025.
 
-Previously, I built Java/Spring Boot integrations at Mercado Libre and worked
+Earlier, I built Java/Spring Boot integrations at Mercado Libre and worked
 on Cairo smart contracts and libraries at Lambda Class.
 
-For my next role, I'm interested in backend and blockchain infrastructure
-positions that combine production ownership, smart contracts, and product
-engineering.
-
-## Currently Building: Explorators
+## Currently Building: [Explorators](https://explorators.world/)
 
 <img src="assets/explorators.gif" width="100%" alt="Explorators: an interactive world for exploring Solana activity">
 
-An interactive world for exploring Solana activity. I'm building the realtime
-backend, event ingestion, wallet integration, and onchain donations, alongside
-a React/Phaser client. Currently in active development on devnet.
+An interactive world for exploring live activity on Solana mainnet. I'm
+building the real-time backend, event ingestion, wallet integration, and a
+React/Phaser client. Onchain donations in SOL and USDC run through a Rust
+program built with Pinocchio.
 
 **Backend:** TypeScript, Node.js, Fastify, WebSockets, Redis Streams, PostgreSQL  
-**Onchain & client:** Solana, Rust, Anchor, Metaplex, React, Phaser
+**Onchain & client:** Solana, Rust, Pinocchio, Metaplex Core, React, Phaser
 
 ## Production Engineering
 
-My work on Jokers of Neon spans the backend and onchain infrastructure behind
-the game:
+At Caravana Studio, I worked on the backend and onchain infrastructure behind
+Jokers of Neon:
 
 - TypeScript/Node.js APIs, background workers, transaction queues, scheduled
   jobs, payment flows, and third-party integrations.
@@ -46,10 +46,14 @@ the game:
 
 [Browse 200+ merged PRs at Caravana Studio](https://github.com/search?o=desc&q=author%3Adubzn+is%3Apr+is%3Amerged+org%3Acaravana-studio&s=created&type=pullrequests)
 
-## Open Source
+Open Source
 
 I've contributed fixes, features, tests, and developer tooling across smart
-contracts, backend infrastructure, and the Starknet ecosystem.
+contracts, backend infrastructure, and the Starknet and Stellar ecosystems.
+
+**OpenZeppelin Stellar Contracts** · Added a Rust test harness for custom
+smart account policies, covering signer requirements and how spending limits
+interact with signer thresholds. [Merged PR #998](https://github.com/OpenZeppelin/stellar-contracts/pull/998)
 
 [Browse 70+ merged PRs across 15+ external repositories](https://github.com/search?o=desc&q=author%3Adubzn+is%3Apr+is%3Amerged+-user%3Adubzn+-org%3Acaravana-studio+-org%3Aamegakure-studio&s=created&type=pullrequests)
 
@@ -61,8 +65,6 @@ Contributions include work across
 [Alexandria](https://github.com/keep-starknet-strange/alexandria),
 [Yet Another Swap](https://github.com/lambdaclass/yet-another-swap), and
 [Logos C++ SDK](https://github.com/logos-co/logos-cpp-sdk).
-
-## Core Stack
 
 <p>
   <img src="assets/cairo.png" width="24" alt="Cairo" title="Cairo">
@@ -212,5 +214,4 @@ the projects were presented:
 
 ## Contact
 
-- X: [@dub_zn](https://x.com/dub_zn)
-- [Send me an email](mailto:santiagodgalvan@gmail.com)
+[X](https://x.com/dub_zn) · [Email](mailto:santiagodgalvan@gmail.com)
