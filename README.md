@@ -46,7 +46,7 @@ Jokers of Neon:
 
 [Browse 200+ merged PRs at Caravana Studio](https://github.com/search?o=desc&q=author%3Adubzn+is%3Apr+is%3Amerged+org%3Acaravana-studio&s=created&type=pullrequests)
 
-Open Source
+## Open Source Contributions
 
 I've contributed fixes, features, tests, and developer tooling across smart
 contracts, backend infrastructure, and the Starknet and Stellar ecosystems.
