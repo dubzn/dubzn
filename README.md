@@ -9,7 +9,7 @@ blockchain infrastructure.
 I'm currently a senior blockchain engineer at [Remitee](https://business.remitee.com/en),
 working on onchain infrastructure for cross-border payments.
 
-Previously, I worked as a backend engineer at [Caravana Studio](https://caravana.studio)
+Previously, I worked as a backend engineer at [Caravana Studio](https://caravana-studio.com)
 on [Jokers of Neon](https://jokersofneon.com/), a production
 multichain, cross-platform onchain card game on Celo and Starknet, available on
 the web, App Store, Google Play, and desktop. The game has processed 350K+
